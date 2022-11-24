@@ -1,5 +1,3 @@
-# Goals for estuary
-
 * create a multidatacenter seaweedfs cluster that serves as the first class data lake resource for estuary. 
 * Data gets uploaded to seaweedfs datalake as soon as a customer sends it to estuary
 * we run an augmented instance of seaweedfs that automatically pins to IPFS any files that are stored with it ( likely candidate to fork [go-pebble-ds](https://github.com/ipfs/go-ds-pebble/blob/master/datastore.go) and replace specific code with api calls to our seaweedfs datalake 
